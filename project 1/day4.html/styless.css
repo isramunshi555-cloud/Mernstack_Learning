@@ -1,0 +1,95 @@
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing:border-box;
+            
+        }
+        .container{
+          
+           
+            overflow-x:none;
+            justify-content: center;
+            background-color: beige;
+            background-color: aliceblue;
+            
+
+        
+
+        }
+        .navcontainer{
+            background: linear-gradient(45deg, #fc8ec5 0.000%, #ff8dd3 25.000%, #ffa1d8 50.000%, #ffc1d2 75.000%, #ffe0c3 100.000%);
+            box-sizing: border-box;
+            
+            color:beige;
+           
+           
+
+           
+        }
+        #navList{
+            
+            display: flex;
+            
+             justify-content: space-between;
+            align-items: center;
+            list-style: none;
+             margin-left: 20px;
+            margin-right: 20px;
+            
+
+        }
+        #navlogo{
+            font-size: 2.5rem;
+        }
+        footer{
+             background: linear-gradient(45deg, #fc8ec5 0.000%, #ff8dd3 25.000%, #ffa1d8 50.000%, #ffc1d2 75.000%, #ffe0c3 100.000%);
+        }
+        .footerclass{
+            color:aliceblue;
+            font-size: 2rem;
+            text-align: center;
+        }
+        .containerbox{
+            box-shadow: 10px 20px 30px 40px black;
+            margin: auto;
+            width: 70%;
+        
+            display: flex;
+            gap:30px;
+            justify-content: space-around;
+            background: linear-gradient(45deg, #fc8ec5 0.000%, #ff8dd3 25.000%, #ffa1d8 50.000%, #ffc1d2 75.000%, #ffe0c3 100.000%);
+
+        }
+          
+            
+            
+           
+
+        
+        }
+        .itembox{
+            display: flex;
+            gap:30px;
+        }
+        .leftbox{
+            margin:10%;
+            gap: 30px;
+            display:flex;
+            flex-direction: column;
+            justify-content: space-around
+
+        }
+        .rightbox{
+            display: flex;
+            flex-direction: column;
+            margin:10%;
+            gap:30px;
+        }
+        h2{
+            font-size:2 rem;
+        }
+
+        
+         
+        

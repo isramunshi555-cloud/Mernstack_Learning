@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+            --primary-color:brown;
+            --custom-width:10px;
+
+        }
+        
+        .conatiner{
+        
+            background-color: beige; 
+            border: 2px  solid black;
+            height: 500px;
+            width: 1000px;
+            padding: 10px;
+            margin: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+        }
+        
+        .box{
+            background-color: rgb(63, 201, 220);
+            border: 1px solid black;
+            padding: 1px;
+            margin: 2px;
+            width: 200px;
+            height: 200px;
+            box-shadow: 0 0 12px red,
+                        0 0 13px blue,
+                        0 0 11px pink;        
+                                       
+        }
+        .box1{
+              text-shadow: 2px 3px 1px white;
+        }
+        img{
+            width: 30px;
+            height: 30px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="conatiner">
+        <div class="box">
+            <h1 class="box1">Welcome to w3school</h1>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+             Laboriosam ducimus
+             <img src="icecream.png">
+        </div>
+    </div>
+</body>
+</html>
+<!-- var(--primary-color); -->

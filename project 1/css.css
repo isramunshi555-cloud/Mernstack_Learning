@@ -1,0 +1,14 @@
+.container{
+    height: 8000px;
+    position: relative;
+ 
+
+.image1{
+    position:fixed;
+
+}
+.image2{
+    position: sticky;
+     right:100px;
+    margin-left: 2000px;
+}
